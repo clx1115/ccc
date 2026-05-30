@@ -1,0 +1,33 @@
+version: '3.9'
+services:
+  python:
+    container_name: denovahomes_crawling
+    hostname: denovahomes_crawling
+    restart: always
+    image: python:3.12-slim
+    ports:
+      - "7114:7000"
+    volumes:
+      - .:/app:rw
+    working_dir: /app
+    command:
+      - /bin/bash
+      - -c
+      - |
+        echo "Installing system dependencies..."
+        apt-get update
+        apt-get install -y apt-utils wget gnupg unzip curl xvfb libgtk-3-0 libgdk-pixbuf2.0-0 libxss1 libgconf-2-4 libxtst6 libxrandr2 libasound2 libpangocairo-1.0-0 libatk1.0-0 libcairo-gobject2 fonts-liberation libappindicator3-1 libnss3 lsb-release xdg-utils libcairo2-dev libgirepository1.0-dev pkg-config gcc g++
+        echo "Installing Python dependencies..."
+        pip install --no-cache-dir -r requirements.txt
+
+        echo "Starting API server..."
+        python api_server.py
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+      - LANG=C.UTF-8
+      - LC_ALL=C.UTF-8
+      - PYTHONIOENCODING=utf-8
+networks:
+  metanet1:
+    driver: bridge

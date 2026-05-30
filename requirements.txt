@@ -1,0 +1,17 @@
+requests==2.32.2
+beautifulsoup4==4.12.2
+lxml==5.3
+python-dateutil==2.8.2
+mysql-connector-python
+boto3
+botocore
+cairosvg
+Pillow
+requests-ip-rotator
+python-dotenv
+urllib3
+flask
+psutil
+flask-cors
+waitress==3.0.0
+playwright

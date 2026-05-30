@@ -1,0 +1,1781 @@
+2026-05-28 13:06:28,550 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 13:06:28,550 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 13:06:28,550 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 13:06:28,551 - INFO - 当前endpoint: Unknown
+2026-05-28 13:06:29,261 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 13:06:29,381 - INFO - 成功解析出 3 个子社区
+2026-05-28 13:06:29,382 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 13:06:29,382 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 13:06:29,382 - INFO - 当前endpoint: Unknown
+2026-05-28 13:06:29,477 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 13:06:29,688 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 13:06:29,688 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 13:06:52,150 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 13:06:55,873 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 13:06:55,874 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/01_2804_Triad_Place_Livermore_CA-Exterior-DSC00773.jpg (尝试 1/5)
+2026-05-28 13:06:55,874 - INFO - 当前endpoint: Unknown
+2026-05-28 13:06:58,108 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/01_2804_Triad_Place_Livermore_CA-Exterior-DSC00773.jpg
+2026-05-28 13:07:03,118 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/15_2804_Triad_Place_Livermore_CA-Bedroom-DSC00964.jpg (尝试 1/5)
+2026-05-28 13:07:03,118 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:04,348 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/15_2804_Triad_Place_Livermore_CA-Bedroom-DSC00964.jpg
+2026-05-28 13:07:07,756 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/04_2804_Triad_Place_Livermore_CA-Living_room-DSC00833.jpg (尝试 1/5)
+2026-05-28 13:07:07,756 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:08,725 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/04_2804_Triad_Place_Livermore_CA-Living_room-DSC00833.jpg
+2026-05-28 13:07:13,766 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/12_2804_Triad_Place_Livermore_CA-Dining_room-DSC00874.jpg (尝试 1/5)
+2026-05-28 13:07:13,767 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:14,900 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/12_2804_Triad_Place_Livermore_CA-Dining_room-DSC00874.jpg
+2026-05-28 13:07:18,838 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/03_2804_Triad_Place_Livermore_CA-Foyer-DSC00549.jpg (尝试 1/5)
+2026-05-28 13:07:18,838 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:19,733 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/03_2804_Triad_Place_Livermore_CA-Foyer-DSC00549.jpg
+2026-05-28 13:07:23,217 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/11_2804_Triad_Place_Livermore_CA-Kitchen-DSC00880.jpg (尝试 1/5)
+2026-05-28 13:07:23,218 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:24,110 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/11_2804_Triad_Place_Livermore_CA-Kitchen-DSC00880.jpg
+2026-05-28 13:07:27,396 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/16_2804_Triad_Place_Livermore_CA-Bedroom-DSC00970.jpg (尝试 1/5)
+2026-05-28 13:07:27,397 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:28,333 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/16_2804_Triad_Place_Livermore_CA-Bedroom-DSC00970.jpg
+2026-05-28 13:07:32,401 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/10_2804_Triad_Place_Livermore_CA-Kitchen-DSC00862.jpg (尝试 1/5)
+2026-05-28 13:07:32,402 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:32,648 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/10_2804_Triad_Place_Livermore_CA-Kitchen-DSC00862.jpg
+2026-05-28 13:07:36,655 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/18_2804_Triad_Place_Livermore_CA-Bathroom-DSC00979.jpg (尝试 1/5)
+2026-05-28 13:07:36,656 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:37,883 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/18_2804_Triad_Place_Livermore_CA-Bathroom-DSC00979.jpg
+2026-05-28 13:07:41,064 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/09_2804_Triad_Place_Livermore_CA-Dining_room-DSC00570.jpg (尝试 1/5)
+2026-05-28 13:07:41,065 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:42,296 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/09_2804_Triad_Place_Livermore_CA-Dining_room-DSC00570.jpg
+2026-05-28 13:07:45,528 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/11_2804_Triad_Place_Livermore_CA-Bedroom-DSC00623.jpg (尝试 1/5)
+2026-05-28 13:07:45,528 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:46,631 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/11_2804_Triad_Place_Livermore_CA-Bedroom-DSC00623.jpg
+2026-05-28 13:07:49,824 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/05_2804_Triad_Place_Livermore_CA-Living_room-DSC00564.jpg (尝试 1/5)
+2026-05-28 13:07:49,825 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:50,391 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/05_2804_Triad_Place_Livermore_CA-Living_room-DSC00564.jpg
+2026-05-28 13:07:53,606 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/05_2804_Triad_Place_Livermore_CA-Exterior-DSC00791.JPG (尝试 1/5)
+2026-05-28 13:07:53,606 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:54,644 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/05_2804_Triad_Place_Livermore_CA-Exterior-DSC00791.JPG
+2026-05-28 13:07:57,973 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/3/24/RT_Updated.jpg (尝试 1/5)
+2026-05-28 13:07:57,973 - INFO - 当前endpoint: Unknown
+2026-05-28 13:07:58,233 - INFO - 请求成功: https://media.denovahomes.com/50/2025/3/24/RT_Updated.jpg
+2026-05-28 13:08:01,403 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/12_2804_Triad_Place_Livermore_CA-Bedroom-DSC00632.jpg (尝试 1/5)
+2026-05-28 13:08:01,403 - INFO - 当前endpoint: Unknown
+2026-05-28 13:08:02,510 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/12_2804_Triad_Place_Livermore_CA-Bedroom-DSC00632.jpg
+2026-05-28 13:08:05,694 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/10_2804_Triad_Place_Livermore_CA-Dining_room-DSC00582.jpg (尝试 1/5)
+2026-05-28 13:08:05,695 - INFO - 当前endpoint: Unknown
+2026-05-28 13:08:06,834 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/10_2804_Triad_Place_Livermore_CA-Dining_room-DSC00582.jpg
+2026-05-28 13:09:27,054 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 13:09:29,055 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 13:09:29,055 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 13:09:29,055 - INFO - 当前endpoint: Unknown
+2026-05-28 13:09:29,148 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 13:09:29,281 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 13:09:29,281 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 13:10:37,847 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 13:10:39,848 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 13:10:39,848 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-28 13:10:39,849 - INFO - 当前endpoint: Unknown
+2026-05-28 13:10:39,939 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 13:10:40,073 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-28 13:10:40,073 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-28 13:11:26,792 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 13:11:28,793 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-28 13:11:28,793 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-28 13:11:28,793 - INFO - 开始执行资源清理...
+2026-05-28 13:11:28,794 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-28 13:11:28,794 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用4次）
+2026-05-28 13:11:28,794 - INFO - 轻量清理域名 media.denovahomes.com（保留Gateway，已使用16次）
+2026-05-28 13:11:28,794 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-28 13:11:29,751 - INFO - ✓ 图片下载器资源已清理
+2026-05-28 13:11:29,751 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 13:11:29,758 - INFO - ✓ 数据库连接已清理
+2026-05-28 13:11:29,758 - INFO - 资源清理完成
+2026-05-28 13:11:29,763 - INFO - 开始执行资源清理...
+2026-05-28 13:11:29,764 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 13:11:29,768 - INFO - ✓ 数据库连接已清理
+2026-05-28 13:11:29,768 - INFO - 资源清理完成
+2026-05-28 13:17:08,070 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 13:17:08,071 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 13:17:08,071 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 13:17:08,071 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:08,803 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 13:17:08,932 - INFO - 成功解析出 3 个子社区
+2026-05-28 13:17:08,932 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 13:17:08,933 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 13:17:08,933 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:09,041 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 13:17:09,212 - INFO - 正在爬取现房详情页: Unit 61 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 13:17:09,212 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 13:17:09,212 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:09,462 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 13:17:09,560 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 13:17:09,560 - INFO - 正在爬取现房详情页: Homesite #54 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 13:17:09,561 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 13:17:09,561 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:09,818 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 13:17:09,915 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 13:17:09,915 - INFO - 正在爬取现房详情页: Homesite #69 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 13:17:09,915 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 13:17:09,915 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:10,158 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 13:17:10,260 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 13:17:10,260 - INFO - 正在爬取现房详情页: Homesite #71 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 13:17:10,261 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 13:17:10,261 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:10,499 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 13:17:10,592 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 13:17:10,596 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 13:17:10,596 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 13:17:33,733 - ERROR - 图片处理和入库失败 Row Townhomes at Cava: 2013 (HY000): Lost connection to MySQL server at 'reading initial communication packet', system error: 0
+2026-05-28 13:17:35,753 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 13:17:35,753 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 13:17:35,753 - INFO - 当前endpoint: Unknown
+2026-05-28 13:17:35,857 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 13:17:35,991 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 13:17:35,991 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 13:17:59,184 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 13:18:23,480 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 13:18:23,480 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 13:18:23,481 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 13:18:23,481 - INFO - 当前endpoint: Unknown
+2026-05-28 13:18:24,071 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 13:18:24,191 - INFO - 成功解析出 3 个子社区
+2026-05-28 13:18:24,192 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 13:18:24,192 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 13:18:24,193 - INFO - 当前endpoint: Unknown
+2026-05-28 13:18:24,310 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 13:18:24,482 - INFO - 正在爬取现房详情页: Unit 61 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 13:18:24,482 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 13:18:24,483 - INFO - 当前endpoint: Unknown
+2026-05-28 13:18:24,596 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 13:18:24,695 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 13:18:24,695 - INFO - 正在爬取现房详情页: Homesite #54 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 13:18:24,695 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 13:18:24,695 - INFO - 当前endpoint: Unknown
+2026-05-28 13:18:24,810 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 13:18:24,907 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 13:18:24,908 - INFO - 正在爬取现房详情页: Homesite #69 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 13:18:24,908 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 13:18:24,908 - INFO - 当前endpoint: Unknown
+2026-05-28 13:18:25,021 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 13:18:25,124 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 13:18:25,125 - INFO - 正在爬取现房详情页: Homesite #71 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 13:18:25,125 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 13:18:25,125 - INFO - 当前endpoint: Unknown
+2026-05-28 13:18:25,238 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 13:18:25,333 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 13:18:25,335 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 13:18:25,336 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 13:18:48,657 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 13:19:23,978 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 13:19:23,978 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/04_2804_Triad_Place_Livermore_CA-Exterior-DSC00758_eoY0g9S.JPG (尝试 1/5)
+2026-05-28 13:19:23,978 - INFO - 当前endpoint: Unknown
+2026-05-28 13:19:25,936 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/04_2804_Triad_Place_Livermore_CA-Exterior-DSC00758_eoY0g9S.JPG
+2026-05-28 13:19:30,134 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_005-DINING.jpg (尝试 1/5)
+2026-05-28 13:19:30,134 - INFO - 当前endpoint: Unknown
+2026-05-28 13:19:31,444 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_005-DINING.jpg
+2026-05-28 13:19:36,947 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/02_2804_Triad_Place_Livermore_CA-Exterior-DSC00393_grtvEM3.JPG (尝试 1/5)
+2026-05-28 13:19:36,947 - INFO - 当前endpoint: Unknown
+2026-05-28 13:19:37,955 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/02_2804_Triad_Place_Livermore_CA-Exterior-DSC00393_grtvEM3.JPG
+2026-05-28 13:19:42,661 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_002-ENTRY.jpg (尝试 1/5)
+2026-05-28 13:19:42,662 - INFO - 当前endpoint: Unknown
+2026-05-28 13:19:43,791 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_002-ENTRY.jpg
+2026-05-28 13:19:48,867 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/14_2804_Triad_Place_Livermore_CA-Kitchen-DSC00474_J3pdexL.JPG (尝试 1/5)
+2026-05-28 13:19:48,867 - INFO - 当前endpoint: Unknown
+2026-05-28 13:19:50,058 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/14_2804_Triad_Place_Livermore_CA-Kitchen-DSC00474_J3pdexL.JPG
+2026-05-28 13:19:54,782 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/11_2804_Triad_Place_Livermore_CA-Bedroom-PDSC1053.jpg (尝试 1/5)
+2026-05-28 13:19:54,782 - INFO - 当前endpoint: Unknown
+2026-05-28 13:19:55,762 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/11_2804_Triad_Place_Livermore_CA-Bedroom-PDSC1053.jpg
+2026-05-28 13:19:58,988 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_38_21_AM.png (尝试 1/5)
+2026-05-28 13:19:58,988 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:00,333 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_38_21_AM.png
+2026-05-28 13:20:03,623 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/13_2804_Triad_Place_Livermore_CA-Bedroom-PDSC0943.jpg (尝试 1/5)
+2026-05-28 13:20:03,623 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:04,844 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/13_2804_Triad_Place_Livermore_CA-Bedroom-PDSC0943.jpg
+2026-05-28 13:20:08,317 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/16_2804_Triad_Place_Livermore_CA-Bathroom-PDSC0631.jpg (尝试 1/5)
+2026-05-28 13:20:08,317 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:09,131 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/16_2804_Triad_Place_Livermore_CA-Bathroom-PDSC0631.jpg
+2026-05-28 13:20:12,152 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_42_17_AM.jpg (尝试 1/5)
+2026-05-28 13:20:12,152 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:12,903 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_42_17_AM.jpg
+2026-05-28 13:20:16,528 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/05_2804_Triad_Place_Livermore_CA-Exterior-DSC00791_OnguSQB.JPG (尝试 1/5)
+2026-05-28 13:20:16,528 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:18,008 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/05_2804_Triad_Place_Livermore_CA-Exterior-DSC00791_OnguSQB.JPG
+2026-05-28 13:20:19,824 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_006-DINING.jpg (尝试 1/5)
+2026-05-28 13:20:19,824 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:21,097 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_006-DINING.jpg
+2026-05-28 13:20:26,999 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/09_2804_Triad_Place_Livermore_CA-Dining_room-PDSC0773.jpg (尝试 1/5)
+2026-05-28 13:20:26,999 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:28,262 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/09_2804_Triad_Place_Livermore_CA-Dining_room-PDSC0773.jpg
+2026-05-28 13:20:31,730 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/09_2804_Triad_Place_Livermore_CA-Living_room-DSC00417_MBr47bF.JPG (尝试 1/5)
+2026-05-28 13:20:31,730 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:32,698 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/09_2804_Triad_Place_Livermore_CA-Living_room-DSC00417_MBr47bF.JPG
+2026-05-28 13:20:35,802 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/10_2804_Triad_Place_Livermore_CA-Bedroom-PDSC0963.jpg (尝试 1/5)
+2026-05-28 13:20:35,802 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:36,949 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/10_2804_Triad_Place_Livermore_CA-Bedroom-PDSC0963.jpg
+2026-05-28 13:20:40,144 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/16_2804_Triad_Place_Livermore_CA-Bathroom-DSC00525_7IUS1GW.jpg (尝试 1/5)
+2026-05-28 13:20:40,144 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:41,063 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/16_2804_Triad_Place_Livermore_CA-Bathroom-DSC00525_7IUS1GW.jpg
+2026-05-28 13:20:47,917 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_012-PRIMARY_BATH.jpg (尝试 1/5)
+2026-05-28 13:20:47,918 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:48,974 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_012-PRIMARY_BATH.jpg
+2026-05-28 13:20:52,095 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_009-PRIMARY_BEDROOM.jpg (尝试 1/5)
+2026-05-28 13:20:52,095 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:53,214 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_009-PRIMARY_BEDROOM.jpg
+2026-05-28 13:20:56,620 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/02_2804_Triad_Place_Livermore_CA-Living_room-PDSC0883.jpg (尝试 1/5)
+2026-05-28 13:20:56,620 - INFO - 当前endpoint: Unknown
+2026-05-28 13:20:57,949 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/02_2804_Triad_Place_Livermore_CA-Living_room-PDSC0883.jpg
+2026-05-28 13:21:01,176 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_007-KITCHEN.jpg (尝试 1/5)
+2026-05-28 13:21:01,176 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:02,716 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_007-KITCHEN.jpg
+2026-05-28 13:21:05,934 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_30_41_AM.jpg (尝试 1/5)
+2026-05-28 13:21:05,935 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:06,918 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_30_41_AM.jpg
+2026-05-28 13:21:10,627 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_009-PRIMARY_BEDROOM.jpg (尝试 1/5)
+2026-05-28 13:21:10,627 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:11,967 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_009-PRIMARY_BEDROOM.jpg
+2026-05-28 13:21:15,002 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_004-GREAT_ROOM.jpg (尝试 1/5)
+2026-05-28 13:21:15,002 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:16,438 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_004-GREAT_ROOM.jpg
+2026-05-28 13:21:19,565 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_011-PRIMARY_BATH.jpg (尝试 1/5)
+2026-05-28 13:21:19,565 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:20,707 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_011-PRIMARY_BATH.jpg
+2026-05-28 13:21:23,745 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_011-MASTER_BATH.jpg (尝试 1/5)
+2026-05-28 13:21:23,745 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:24,808 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_011-MASTER_BATH.jpg
+2026-05-28 13:21:27,976 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_008-KITCHEN.jpg (尝试 1/5)
+2026-05-28 13:21:27,977 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:29,770 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_008-KITCHEN.jpg
+2026-05-28 13:21:34,703 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_005-DINING.jpg (尝试 1/5)
+2026-05-28 13:21:34,703 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:36,324 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_005-DINING.jpg
+2026-05-28 13:21:41,703 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/03_2804_Triad_Place_Livermore_CA-Living_room-PDSC0828.jpg (尝试 1/5)
+2026-05-28 13:21:41,703 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:42,722 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/03_2804_Triad_Place_Livermore_CA-Living_room-PDSC0828.jpg
+2026-05-28 13:21:46,033 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_003-GREAT_ROOM.jpg (尝试 1/5)
+2026-05-28 13:21:46,033 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:47,540 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_003-GREAT_ROOM.jpg
+2026-05-28 13:21:51,369 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/18_2804_Triad_Place_Livermore_CA-Others-DSC00504_J8kAoKa.JPG (尝试 1/5)
+2026-05-28 13:21:51,370 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:52,294 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/18_2804_Triad_Place_Livermore_CA-Others-DSC00504_J8kAoKa.JPG
+2026-05-28 13:21:55,335 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_48_25_AM.png (尝试 1/5)
+2026-05-28 13:21:55,335 - INFO - 当前endpoint: Unknown
+2026-05-28 13:21:56,431 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/ChatGPT_Image_Jun_9_2025_08_48_25_AM.png
+2026-05-28 13:21:59,488 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_006-DINING.jpg (尝试 1/5)
+2026-05-28 13:21:59,488 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:00,648 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_006-DINING.jpg
+2026-05-28 13:22:04,239 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/17_2804_Triad_Place_Livermore_CA-Bathroom-PDSC1076.jpg (尝试 1/5)
+2026-05-28 13:22:04,240 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:05,309 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/17_2804_Triad_Place_Livermore_CA-Bathroom-PDSC1076.jpg
+2026-05-28 13:22:08,350 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_008-KITCHEN.jpg (尝试 1/5)
+2026-05-28 13:22:08,351 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:09,656 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_008-KITCHEN.jpg
+2026-05-28 13:22:13,125 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_003-GREAT_ROOM.jpg (尝试 1/5)
+2026-05-28 13:22:13,125 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:15,199 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_003-GREAT_ROOM.jpg
+2026-05-28 13:22:18,764 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_001-ENTRY.jpg (尝试 1/5)
+2026-05-28 13:22:18,764 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:19,769 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_001-ENTRY.jpg
+2026-05-28 13:22:23,760 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/10_2804_Triad_Place_Livermore_CA-Living_room-DSC00489_Oiy9Wwk.JPG (尝试 1/5)
+2026-05-28 13:22:23,760 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:24,777 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/10_2804_Triad_Place_Livermore_CA-Living_room-DSC00489_Oiy9Wwk.JPG
+2026-05-28 13:22:28,338 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/05_2804_Triad_Place_Livermore_CA-Living_room-PDSC0788.jpg (尝试 1/5)
+2026-05-28 13:22:28,339 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:29,417 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/05_2804_Triad_Place_Livermore_CA-Living_room-PDSC0788.jpg
+2026-05-28 13:22:32,413 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_010-PRIMARY_BEDROOM.jpg (尝试 1/5)
+2026-05-28 13:22:32,413 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:33,553 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_010-PRIMARY_BEDROOM.jpg
+2026-05-28 13:22:37,590 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/13_2804_Triad_Place_Livermore_CA-Kitchen-DSC00459_lgfLiCl.JPG (尝试 1/5)
+2026-05-28 13:22:37,590 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:38,431 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/13_2804_Triad_Place_Livermore_CA-Kitchen-DSC00459_lgfLiCl.JPG
+2026-05-28 13:22:41,451 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/03_2804_Triad_Place_Livermore_CA-Exterior-DSC00423_N1P9hU3.JPG (尝试 1/5)
+2026-05-28 13:22:41,451 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:42,684 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/03_2804_Triad_Place_Livermore_CA-Exterior-DSC00423_N1P9hU3.JPG
+2026-05-28 13:22:45,769 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/17_2804_Triad_Place_Livermore_CA-Others-DSC00480_8Ktyus8.jpg (尝试 1/5)
+2026-05-28 13:22:45,769 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:46,747 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/17_2804_Triad_Place_Livermore_CA-Others-DSC00480_8Ktyus8.jpg
+2026-05-28 13:22:50,526 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/15_2804_Triad_Place_Livermore_CA-Bathroom-DSC00384_FJe87Ec.jpg (尝试 1/5)
+2026-05-28 13:22:50,526 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:51,467 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/15_2804_Triad_Place_Livermore_CA-Bathroom-DSC00384_FJe87Ec.jpg
+2026-05-28 13:22:54,467 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/06_2804_Triad_Place_Livermore_CA-Foyer-DSC00543_FDAhBRM.jpg (尝试 1/5)
+2026-05-28 13:22:54,467 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:55,333 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/06_2804_Triad_Place_Livermore_CA-Foyer-DSC00543_FDAhBRM.jpg
+2026-05-28 13:22:58,435 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/15_2804_Triad_Place_Livermore_CA-Bathroom-PDSC0661.jpg (尝试 1/5)
+2026-05-28 13:22:58,435 - INFO - 当前endpoint: Unknown
+2026-05-28 13:22:59,898 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/15_2804_Triad_Place_Livermore_CA-Bathroom-PDSC0661.jpg
+2026-05-28 13:23:02,904 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/08_2804_Triad_Place_Livermore_CA-Living_room-DSC00399_NYmj2mt.JPG (尝试 1/5)
+2026-05-28 13:23:02,904 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:03,704 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/08_2804_Triad_Place_Livermore_CA-Living_room-DSC00399_NYmj2mt.JPG
+2026-05-28 13:23:06,798 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_002-ENTRY.jpg (尝试 1/5)
+2026-05-28 13:23:06,798 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:07,932 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT3_UT-CAM_002-ENTRY.jpg
+2026-05-28 13:23:10,907 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_001-ENTRY.jpg (尝试 1/5)
+2026-05-28 13:23:10,907 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:12,679 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_001-ENTRY.jpg
+2026-05-28 13:23:17,687 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_004-GREAT_ROOM.jpg (尝试 1/5)
+2026-05-28 13:23:17,687 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:19,415 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_004-GREAT_ROOM.jpg
+2026-05-28 13:23:22,423 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/07_2804_Triad_Place_Livermore_CA-Living_room-DSC00405_bYC9AmU.JPG (尝试 1/5)
+2026-05-28 13:23:22,424 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:23,564 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/07_2804_Triad_Place_Livermore_CA-Living_room-DSC00405_bYC9AmU.JPG
+2026-05-28 13:23:27,029 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/07_2804_Triad_Place_Livermore_CA-Kitchen-PDSC0698.jpg (尝试 1/5)
+2026-05-28 13:23:27,030 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:28,031 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/07_2804_Triad_Place_Livermore_CA-Kitchen-PDSC0698.jpg
+2026-05-28 13:23:30,971 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/14_2804_Triad_Place_Livermore_CA-Bathroom-PDSC0986.jpg (尝试 1/5)
+2026-05-28 13:23:30,972 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:32,012 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/14_2804_Triad_Place_Livermore_CA-Bathroom-PDSC0986.jpg
+2026-05-28 13:23:34,987 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/12_2804_Triad_Place_Livermore_CA-Kitchen-DSC00450_PYXwZNP.JPG (尝试 1/5)
+2026-05-28 13:23:34,987 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:35,821 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/12_2804_Triad_Place_Livermore_CA-Kitchen-DSC00450_PYXwZNP.JPG
+2026-05-28 13:23:38,763 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/08_2804_Triad_Place_Livermore_CA-Kitchen-PDSC0718.jpg (尝试 1/5)
+2026-05-28 13:23:38,763 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:40,025 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/08_2804_Triad_Place_Livermore_CA-Kitchen-PDSC0718.jpg
+2026-05-28 13:23:43,021 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_007-KITCHEN.jpg (尝试 1/5)
+2026-05-28 13:23:43,022 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:44,841 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_007-KITCHEN.jpg
+2026-05-28 13:23:48,356 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/04_2804_Triad_Place_Livermore_CA-Living_room-PDSC0803.jpg (尝试 1/5)
+2026-05-28 13:23:48,357 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:49,405 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/04_2804_Triad_Place_Livermore_CA-Living_room-PDSC0803.jpg
+2026-05-28 13:23:52,387 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_010-PRIMARY_BEDROOM.jpg (尝试 1/5)
+2026-05-28 13:23:52,387 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:53,437 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_010-PRIMARY_BEDROOM.jpg
+2026-05-28 13:23:57,790 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/11_2804_Triad_Place_Livermore_CA-Living_room-DSC00498_MLd1p5F.JPG (尝试 1/5)
+2026-05-28 13:23:57,790 - INFO - 当前endpoint: Unknown
+2026-05-28 13:23:59,615 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/11_2804_Triad_Place_Livermore_CA-Living_room-DSC00498_MLd1p5F.JPG
+2026-05-28 13:24:02,691 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_012-MASTER_BATH.jpg (尝试 1/5)
+2026-05-28 13:24:02,691 - INFO - 当前endpoint: Unknown
+2026-05-28 13:24:03,791 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/PLAN_RT5_UT-CAM_012-MASTER_BATH.jpg
+2026-05-28 13:24:08,373 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/06_2804_Triad_Place_Livermore_CA-Kitchen-PDSC0728.jpg (尝试 1/5)
+2026-05-28 13:24:08,373 - INFO - 当前endpoint: Unknown
+2026-05-28 13:24:09,313 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/06_2804_Triad_Place_Livermore_CA-Kitchen-PDSC0728.jpg
+2026-05-28 13:24:12,822 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/12/18/12_2804_Triad_Place_Livermore_CA-Bedroom-PDSC1028.jpg (尝试 1/5)
+2026-05-28 13:24:12,822 - INFO - 当前endpoint: Unknown
+2026-05-28 13:24:13,746 - INFO - 请求成功: https://media.denovahomes.com/50/2025/12/18/12_2804_Triad_Place_Livermore_CA-Bedroom-PDSC1028.jpg
+2026-05-28 13:26:59,434 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 13:27:01,435 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 13:27:01,435 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 13:27:01,436 - INFO - 当前endpoint: Unknown
+2026-05-28 13:27:01,560 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 13:27:01,693 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 13:27:01,693 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 13:27:46,644 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 13:27:48,645 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 13:27:48,645 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-28 13:27:48,646 - INFO - 当前endpoint: Unknown
+2026-05-28 13:27:48,766 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 13:27:48,981 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-28 13:27:48,982 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-28 13:28:40,140 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 13:28:42,141 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-28 13:28:42,142 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-28 13:28:42,143 - INFO - 开始执行资源清理...
+2026-05-28 13:28:42,143 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-28 13:28:42,143 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用8次）
+2026-05-28 13:28:42,143 - INFO - 轻量清理域名 media.denovahomes.com（保留Gateway，已使用61次）
+2026-05-28 13:28:42,143 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-28 13:28:43,013 - INFO - ✓ 图片下载器资源已清理
+2026-05-28 13:28:43,014 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 13:28:43,019 - INFO - ✓ 数据库连接已清理
+2026-05-28 13:28:43,019 - INFO - 资源清理完成
+2026-05-28 13:28:43,023 - INFO - 开始执行资源清理...
+2026-05-28 13:28:43,023 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 13:28:43,027 - INFO - ✓ 数据库连接已清理
+2026-05-28 13:28:43,028 - INFO - 资源清理完成
+2026-05-28 17:13:28,076 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:13:28,076 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:13:28,077 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 17:13:28,078 - INFO - 当前endpoint: Unknown
+2026-05-28 17:13:28,984 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:13:29,104 - INFO - 成功解析出 3 个子社区
+2026-05-28 17:13:29,105 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:13:29,105 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 17:13:29,105 - INFO - 当前endpoint: Unknown
+2026-05-28 17:13:29,637 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:13:29,809 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:13:29,809 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 17:13:29,810 - INFO - 当前endpoint: Unknown
+2026-05-28 17:13:32,815 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:13:32,924 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 17:13:32,924 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:13:32,924 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 17:13:32,925 - INFO - 当前endpoint: Unknown
+2026-05-28 17:13:36,336 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:13:36,435 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 17:13:36,435 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:13:36,435 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 17:13:36,435 - INFO - 当前endpoint: Unknown
+2026-05-28 17:13:37,769 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:13:37,872 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 17:13:37,873 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:13:37,873 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 17:13:37,873 - INFO - 当前endpoint: Unknown
+2026-05-28 17:13:38,155 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:13:38,250 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 17:13:38,253 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 17:13:38,254 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 17:14:05,115 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 17:14:25,285 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:14:25,285 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:14:25,285 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 17:14:25,286 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:25,878 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:14:26,003 - INFO - 成功解析出 3 个子社区
+2026-05-28 17:14:26,004 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:14:26,004 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 17:14:26,004 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:26,126 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:14:26,317 - INFO - 正在爬取现房详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:14:26,318 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 17:14:26,318 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:26,681 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:14:26,783 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 17:14:26,783 - INFO - 正在爬取现房详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:14:26,784 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 17:14:26,784 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:26,964 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:14:27,073 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 17:14:27,073 - INFO - 正在爬取现房详情页: Residence 3 -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:14:27,073 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 17:14:27,073 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:27,179 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:14:27,287 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 17:14:27,287 - INFO - 正在爬取现房详情页: Residence 5 -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:14:27,287 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 17:14:27,287 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:27,394 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:14:27,491 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 17:14:27,494 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 17:14:27,494 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 17:14:41,525 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:14:41,526 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/17_2804_Triad_Place_Livermore_CA-Bathroom-DSC00713.jpg (尝试 1/5)
+2026-05-28 17:14:41,526 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:43,773 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/17_2804_Triad_Place_Livermore_CA-Bathroom-DSC00713.jpg
+2026-05-28 17:14:51,178 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/13_2804_Triad_Place_Livermore_CA-Bedroom-DSC00689.jpg (尝试 1/5)
+2026-05-28 17:14:51,179 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:52,414 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/13_2804_Triad_Place_Livermore_CA-Bedroom-DSC00689.jpg
+2026-05-28 17:14:53,645 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 17:14:58,192 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/14_2804_Triad_Place_Livermore_CA-Bedroom-DSC00701.jpg (尝试 1/5)
+2026-05-28 17:14:58,192 - INFO - 当前endpoint: Unknown
+2026-05-28 17:14:59,213 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/14_2804_Triad_Place_Livermore_CA-Bedroom-DSC00701.jpg
+2026-05-28 17:15:14,620 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/20_2804_Triad_Place_Livermore_CA-Others-DSC00665.jpg (尝试 1/5)
+2026-05-28 17:15:14,620 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:15,764 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/20_2804_Triad_Place_Livermore_CA-Others-DSC00665.jpg
+2026-05-28 17:15:20,545 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/04_2804_Triad_Place_Livermore_CA-Living_room-DSC00558.jpg (尝试 1/5)
+2026-05-28 17:15:20,545 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:21,469 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/04_2804_Triad_Place_Livermore_CA-Living_room-DSC00558.jpg
+2026-05-28 17:15:25,853 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/15_2804_Triad_Place_Livermore_CA-Bathroom-DSC00644.jpg (尝试 1/5)
+2026-05-28 17:15:25,853 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:26,452 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:15:26,452 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/18_2804_Triad_Place_Livermore_CA-Others-DSC00591.jpg (尝试 1/5)
+2026-05-28 17:15:26,452 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:27,002 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/15_2804_Triad_Place_Livermore_CA-Bathroom-DSC00644.jpg
+2026-05-28 17:15:28,034 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/18_2804_Triad_Place_Livermore_CA-Others-DSC00591.jpg
+2026-05-28 17:15:37,926 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/16_2804_Triad_Place_Livermore_CA-Bathroom-DSC00674.jpg (尝试 1/5)
+2026-05-28 17:15:37,926 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:38,061 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/06_2804_Triad_Place_Livermore_CA-Living_room-DSC00597.jpg (尝试 1/5)
+2026-05-28 17:15:38,062 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:38,898 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/16_2804_Triad_Place_Livermore_CA-Bathroom-DSC00674.jpg
+2026-05-28 17:15:39,456 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/06_2804_Triad_Place_Livermore_CA-Living_room-DSC00597.jpg
+2026-05-28 17:15:45,338 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/08_2804_Triad_Place_Livermore_CA-Kitchen-DSC00588.jpg (尝试 1/5)
+2026-05-28 17:15:45,338 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:46,119 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/08_2804_Triad_Place_Livermore_CA-Kitchen-DSC00588.jpg
+2026-05-28 17:15:48,353 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/02_2804_Triad_Place_Livermore_CA-Exterior-DSC00773-3.jpg (尝试 1/5)
+2026-05-28 17:15:48,354 - INFO - 当前endpoint: Unknown
+2026-05-28 17:15:49,605 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/02_2804_Triad_Place_Livermore_CA-Exterior-DSC00773-3.jpg
+2026-05-28 17:16:06,248 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/02_2804_Triad_Place_Livermore_CA-Exterior-DSC00773-3.jpg (尝试 1/5)
+2026-05-28 17:16:06,248 - INFO - 当前endpoint: Unknown
+2026-05-28 17:16:06,469 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/02_2804_Triad_Place_Livermore_CA-Exterior-DSC00773-3.jpg
+2026-05-28 17:16:11,449 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/19_2804_Triad_Place_Livermore_CA-Others-DSC00650.jpg (尝试 1/5)
+2026-05-28 17:16:11,449 - INFO - 当前endpoint: Unknown
+2026-05-28 17:16:12,613 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/19_2804_Triad_Place_Livermore_CA-Others-DSC00650.jpg
+2026-05-28 17:16:33,338 - INFO - 发送 GET 请求到 https://media.denovahomes.com/50/2025/6/9/19_2804_Triad_Place_Livermore_CA-Others-DSC00650.jpg (尝试 1/5)
+2026-05-28 17:16:33,338 - INFO - 当前endpoint: Unknown
+2026-05-28 17:16:33,530 - INFO - 请求成功: https://media.denovahomes.com/50/2025/6/9/19_2804_Triad_Place_Livermore_CA-Others-DSC00650.jpg
+2026-05-28 17:18:39,802 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:18:41,802 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:18:41,802 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 17:18:41,803 - INFO - 当前endpoint: Unknown
+2026-05-28 17:18:43,297 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:18:43,431 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 17:18:43,432 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 17:18:50,627 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:18:52,628 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:18:52,628 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 17:18:52,628 - INFO - 当前endpoint: Unknown
+2026-05-28 17:18:52,802 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:18:52,935 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 17:18:52,935 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 17:20:08,817 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:20:08,818 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:20:08,818 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 17:20:08,819 - INFO - 当前endpoint: Unknown
+2026-05-28 17:20:09,428 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:20:09,552 - INFO - 成功解析出 3 个子社区
+2026-05-28 17:20:09,553 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:20:09,554 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 17:20:09,554 - INFO - 当前endpoint: Unknown
+2026-05-28 17:20:09,663 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:20:09,839 - INFO - 正在爬取现房详情页: Unit 61 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:20:09,839 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 17:20:09,840 - INFO - 当前endpoint: Unknown
+2026-05-28 17:20:09,978 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:20:10,080 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 17:20:10,080 - INFO - 正在爬取现房详情页: Homesite #54 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:20:10,080 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 17:20:10,080 - INFO - 当前endpoint: Unknown
+2026-05-28 17:20:10,187 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:20:10,286 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 17:20:10,287 - INFO - 正在爬取现房详情页: Homesite #69 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:20:10,288 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 17:20:10,288 - INFO - 当前endpoint: Unknown
+2026-05-28 17:20:10,394 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:20:10,504 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 17:20:10,504 - INFO - 正在爬取现房详情页: Homesite #71 Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:20:10,504 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 17:20:10,505 - INFO - 当前endpoint: Unknown
+2026-05-28 17:20:10,612 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:20:10,707 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 17:20:10,710 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 17:20:10,710 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 17:20:34,261 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 17:23:34,137 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:23:36,138 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:23:36,138 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 17:23:36,138 - INFO - 当前endpoint: Unknown
+2026-05-28 17:23:36,278 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:23:36,423 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 17:23:36,424 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 17:24:19,670 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:24:21,671 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 17:24:21,671 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-28 17:24:21,672 - INFO - 当前endpoint: Unknown
+2026-05-28 17:24:23,150 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 17:24:23,362 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-28 17:24:23,362 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-28 17:25:12,747 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:25:14,748 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-28 17:25:14,750 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-28 17:25:14,750 - INFO - 开始执行资源清理...
+2026-05-28 17:25:14,750 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-28 17:25:14,750 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用8次）
+2026-05-28 17:25:14,751 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-28 17:25:15,690 - INFO - ✓ 图片下载器资源已清理
+2026-05-28 17:25:15,691 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 17:25:15,695 - INFO - ✓ 数据库连接已清理
+2026-05-28 17:25:15,696 - INFO - 资源清理完成
+2026-05-28 17:25:15,698 - INFO - 开始执行资源清理...
+2026-05-28 17:25:15,698 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 17:25:15,703 - INFO - ✓ 数据库连接已清理
+2026-05-28 17:25:15,703 - INFO - 资源清理完成
+2026-05-28 17:38:39,646 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:38:39,647 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:38:39,647 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 17:38:39,647 - INFO - 当前endpoint: Unknown
+2026-05-28 17:38:40,459 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:38:40,578 - INFO - 成功解析出 3 个子社区
+2026-05-28 17:38:40,579 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:38:40,579 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 17:38:40,579 - INFO - 当前endpoint: Unknown
+2026-05-28 17:38:40,701 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:38:40,876 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:38:40,876 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 17:38:40,877 - INFO - 当前endpoint: Unknown
+2026-05-28 17:38:40,985 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:38:41,087 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 17:38:41,087 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:38:41,088 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 17:38:41,088 - INFO - 当前endpoint: Unknown
+2026-05-28 17:38:41,405 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:38:41,503 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 17:38:41,504 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:38:41,504 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 17:38:41,504 - INFO - 当前endpoint: Unknown
+2026-05-28 17:38:41,609 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:38:41,713 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 17:38:41,713 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:38:41,713 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 17:38:41,714 - INFO - 当前endpoint: Unknown
+2026-05-28 17:38:41,819 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:38:41,913 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 17:38:41,916 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 17:38:41,916 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 17:39:05,724 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-28 17:43:42,878 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:43:44,879 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:43:44,879 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-28 17:43:44,879 - INFO - 当前endpoint: Unknown
+2026-05-28 17:43:45,071 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-28 17:43:45,206 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-28 17:43:45,206 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-28 17:44:30,566 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:44:32,568 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 17:44:32,568 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-28 17:44:32,568 - INFO - 当前endpoint: Unknown
+2026-05-28 17:44:32,716 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-28 17:44:32,942 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-28 17:44:32,942 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-28 17:45:22,413 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-28 17:45:24,414 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-28 17:45:24,416 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-28 17:45:24,416 - INFO - 开始执行资源清理...
+2026-05-28 17:45:24,416 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-28 17:45:24,416 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用8次）
+2026-05-28 17:45:24,416 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-28 17:45:25,572 - INFO - ✓ 图片下载器资源已清理
+2026-05-28 17:45:25,573 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 17:45:25,577 - INFO - ✓ 数据库连接已清理
+2026-05-28 17:45:25,577 - INFO - 资源清理完成
+2026-05-28 17:45:25,580 - INFO - 开始执行资源清理...
+2026-05-28 17:45:25,580 - INFO - ✓ IP轮询客户端已关闭
+2026-05-28 17:45:25,584 - INFO - ✓ 数据库连接已清理
+2026-05-28 17:45:25,584 - INFO - 资源清理完成
+2026-05-28 17:59:57,146 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-28 17:59:57,147 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:59:57,147 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-28 17:59:57,148 - INFO - 当前endpoint: Unknown
+2026-05-28 17:59:58,259 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-28 17:59:58,381 - INFO - 成功解析出 3 个子社区
+2026-05-28 17:59:58,381 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:59:58,382 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-28 17:59:58,382 - INFO - 当前endpoint: Unknown
+2026-05-28 17:59:58,547 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-28 17:59:58,721 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:59:58,721 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-28 17:59:58,721 - INFO - 当前endpoint: Unknown
+2026-05-28 17:59:58,854 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-28 17:59:58,957 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-28 17:59:58,957 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:59:58,958 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-28 17:59:58,958 - INFO - 当前endpoint: Unknown
+2026-05-28 17:59:59,307 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-28 17:59:59,419 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-28 17:59:59,420 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:59:59,420 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-28 17:59:59,420 - INFO - 当前endpoint: Unknown
+2026-05-28 17:59:59,522 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-28 17:59:59,626 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-28 17:59:59,626 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:59:59,627 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-28 17:59:59,627 - INFO - 当前endpoint: Unknown
+2026-05-28 17:59:59,727 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-28 17:59:59,821 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-28 17:59:59,825 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-28 17:59:59,825 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-28 18:00:23,773 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 10:45:24,567 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 10:46:24,717 - ERROR - Playwright 截图过程中出现错误: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/", waiting until "networkidle"
+
+2026-05-30 10:46:46,766 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 10:46:58,192 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 10:46:58,192 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 10:47:07,317 - INFO - 正在上传截图到 S3: community/Test_Cava/sitemap_7e6b5ea73339743f.png
+2026-05-30 10:56:17,106 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 10:56:17,108 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 10:56:17,108 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 10:56:17,109 - INFO - 当前endpoint: Unknown
+2026-05-30 10:56:18,206 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 10:56:18,329 - INFO - 成功解析出 3 个子社区
+2026-05-30 10:56:18,329 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 10:56:18,329 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 10:56:18,330 - INFO - 当前endpoint: Unknown
+2026-05-30 10:56:18,447 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 10:56:18,625 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 10:56:18,626 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 10:56:18,626 - INFO - 当前endpoint: Unknown
+2026-05-30 10:56:19,132 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 10:56:19,236 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 10:56:19,236 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 10:56:19,237 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 10:56:19,237 - INFO - 当前endpoint: Unknown
+2026-05-30 10:56:19,482 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 10:56:19,592 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 10:56:19,593 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 10:56:19,593 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 10:56:19,593 - INFO - 当前endpoint: Unknown
+2026-05-30 10:56:19,923 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 10:56:20,027 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 10:56:20,028 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 10:56:20,028 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 10:56:20,028 - INFO - 当前endpoint: Unknown
+2026-05-30 10:56:20,323 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 10:56:20,432 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 10:56:20,433 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 10:56:21,800 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 10:56:32,177 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 10:56:32,177 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 10:56:41,436 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_ef1e8165a014fb5d.png
+2026-05-30 10:56:43,356 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 10:56:43,357 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 10:57:05,497 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 10:58:29,589 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 10:58:29,589 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_ef1e8165a014fb5d.png (尝试 1/5)
+2026-05-30 10:58:29,589 - INFO - 当前endpoint: Unknown
+2026-05-30 10:58:30,789 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_ef1e8165a014fb5d.png
+2026-05-30 11:00:11,961 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:00:13,962 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:00:13,962 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 11:00:13,963 - INFO - 当前endpoint: Unknown
+2026-05-30 11:00:14,080 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:00:14,209 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:00:15,502 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:00:36,192 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:00:36,194 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:00:45,294 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_cbf9bccc196a17ab.png
+2026-05-30 11:00:47,921 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 11:00:47,921 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 11:01:15,653 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_cbf9bccc196a17ab.png (尝试 1/5)
+2026-05-30 11:01:15,653 - INFO - 当前endpoint: Unknown
+2026-05-30 11:01:16,975 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_cbf9bccc196a17ab.png
+2026-05-30 11:01:41,145 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:01:43,147 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:01:43,147 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-30 11:01:43,147 - INFO - 当前endpoint: Unknown
+2026-05-30 11:01:43,391 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:01:43,530 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的交互式地图截图...
+2026-05-30 11:01:44,792 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:01:58,992 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:01:58,992 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:02:08,009 - INFO - 正在上传截图到 S3: community/Stacked_Flats_at_Cava/sitemap_e06bbe845c1eda7b.png
+2026-05-30 11:02:09,717 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-30 11:02:09,718 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-30 11:02:32,921 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_e06bbe845c1eda7b.png (尝试 1/5)
+2026-05-30 11:02:32,921 - INFO - 当前endpoint: Unknown
+2026-05-30 11:02:34,319 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_e06bbe845c1eda7b.png
+2026-05-30 11:03:04,078 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:03:06,080 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-30 11:03:06,081 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-30 11:03:06,081 - INFO - 开始执行资源清理...
+2026-05-30 11:03:06,081 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-30 11:03:06,081 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用8次）
+2026-05-30 11:03:06,082 - INFO - 轻量清理域名 topskyhome.s3.us-west-2.amazonaws.com（保留Gateway，已使用3次）
+2026-05-30 11:03:06,082 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-30 11:03:06,976 - INFO - ✓ 图片下载器资源已清理
+2026-05-30 11:03:06,976 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 11:03:06,981 - INFO - ✓ 数据库连接已清理
+2026-05-30 11:03:06,981 - INFO - 资源清理完成
+2026-05-30 11:03:06,984 - INFO - 开始执行资源清理...
+2026-05-30 11:03:06,984 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 11:03:06,988 - INFO - ✓ 数据库连接已清理
+2026-05-30 11:03:06,989 - INFO - 资源清理完成
+2026-05-30 11:03:44,857 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:03:44,858 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:03:44,858 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 11:03:44,858 - INFO - 当前endpoint: Unknown
+2026-05-30 11:03:45,408 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:03:45,543 - INFO - 成功解析出 3 个子社区
+2026-05-30 11:03:45,543 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:03:45,543 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 11:03:45,545 - INFO - 当前endpoint: Unknown
+2026-05-30 11:03:45,648 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:03:45,827 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:03:45,827 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 11:03:45,827 - INFO - 当前endpoint: Unknown
+2026-05-30 11:03:45,924 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:03:46,036 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 11:03:46,036 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:03:46,037 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 11:03:46,037 - INFO - 当前endpoint: Unknown
+2026-05-30 11:03:46,141 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:03:46,252 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 11:03:46,252 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:03:46,254 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 11:03:46,254 - INFO - 当前endpoint: Unknown
+2026-05-30 11:03:46,348 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:03:46,452 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 11:03:46,452 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:03:46,453 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 11:03:46,453 - INFO - 当前endpoint: Unknown
+2026-05-30 11:03:46,549 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:03:46,649 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 11:03:46,650 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:03:48,159 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:03:57,422 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:03:57,422 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:04:06,420 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_a97c55ff37195c7b.png
+2026-05-30 11:04:08,273 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 11:04:08,273 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 11:04:30,975 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 11:05:14,749 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:05:14,749 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_a97c55ff37195c7b.png (尝试 1/5)
+2026-05-30 11:05:14,750 - INFO - 当前endpoint: Unknown
+2026-05-30 11:05:15,959 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_a97c55ff37195c7b.png
+2026-05-30 11:07:30,532 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:07:32,533 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:07:32,534 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 11:07:32,534 - INFO - 当前endpoint: Unknown
+2026-05-30 11:07:32,664 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:07:32,798 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:07:34,066 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:07:44,660 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:07:44,661 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:07:53,790 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_e41be9bf69cba44e.png
+2026-05-30 11:07:55,460 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 11:07:55,460 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 11:08:15,087 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_e41be9bf69cba44e.png (尝试 1/5)
+2026-05-30 11:08:15,088 - INFO - 当前endpoint: Unknown
+2026-05-30 11:08:16,366 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_e41be9bf69cba44e.png
+2026-05-30 11:08:42,634 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:08:44,635 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:08:44,635 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-30 11:08:44,636 - INFO - 当前endpoint: Unknown
+2026-05-30 11:08:44,770 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:08:44,902 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的交互式地图截图...
+2026-05-30 11:08:46,190 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:08:55,686 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:08:55,686 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:09:04,853 - INFO - 正在上传截图到 S3: community/Stacked_Flats_at_Cava/sitemap_4ee3a0b9284fc36b.png
+2026-05-30 11:09:06,586 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-30 11:09:06,587 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-30 11:09:27,745 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_4ee3a0b9284fc36b.png (尝试 1/5)
+2026-05-30 11:09:27,745 - INFO - 当前endpoint: Unknown
+2026-05-30 11:09:28,930 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_4ee3a0b9284fc36b.png
+2026-05-30 11:09:56,627 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:09:58,628 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-30 11:09:58,629 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-30 11:09:58,629 - INFO - 开始执行资源清理...
+2026-05-30 11:09:58,630 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-30 11:09:58,630 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用8次）
+2026-05-30 11:09:58,630 - INFO - 轻量清理域名 topskyhome.s3.us-west-2.amazonaws.com（保留Gateway，已使用3次）
+2026-05-30 11:09:58,630 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-30 11:09:59,552 - INFO - ✓ 图片下载器资源已清理
+2026-05-30 11:09:59,553 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 11:09:59,557 - INFO - ✓ 数据库连接已清理
+2026-05-30 11:09:59,557 - INFO - 资源清理完成
+2026-05-30 11:09:59,560 - INFO - 开始执行资源清理...
+2026-05-30 11:09:59,561 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 11:09:59,565 - INFO - ✓ 数据库连接已清理
+2026-05-30 11:09:59,565 - INFO - 资源清理完成
+2026-05-30 11:35:21,385 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:35:21,386 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:35:21,386 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 11:35:21,387 - INFO - 当前endpoint: Unknown
+2026-05-30 11:35:21,931 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:35:22,058 - INFO - 成功解析出 3 个子社区
+2026-05-30 11:35:22,059 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:35:22,059 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 11:35:22,059 - INFO - 当前endpoint: Unknown
+2026-05-30 11:35:22,148 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:35:22,320 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:35:22,320 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 11:35:22,321 - INFO - 当前endpoint: Unknown
+2026-05-30 11:35:22,412 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:35:22,512 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 11:35:22,512 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:35:22,512 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 11:35:22,513 - INFO - 当前endpoint: Unknown
+2026-05-30 11:35:22,597 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:35:22,694 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 11:35:22,694 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:35:22,694 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 11:35:22,694 - INFO - 当前endpoint: Unknown
+2026-05-30 11:35:22,776 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:35:22,881 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 11:35:22,881 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:35:22,881 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 11:35:22,881 - INFO - 当前endpoint: Unknown
+2026-05-30 11:35:22,966 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:35:23,059 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 11:35:23,059 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:35:24,396 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:35:34,173 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:35:34,173 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:35:43,210 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_100b34637ed6ee7e.png
+2026-05-30 11:35:45,507 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 11:35:46,555 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:36:01,385 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 11:36:04,559 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 11:36:06,182 - INFO - 提取 POI: Unknown Place - Row Townhomes at Cava
+2026-05-30 11:36:09,937 - INFO - 提取 POI: Unknown Place - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:36:12,172 - INFO - 提取 POI: Unknown Place - North Livermore Avenue, Livermore
+2026-05-30 11:36:14,331 - INFO - 提取 POI: Unknown Place - 3150 Palermo Way, Dublin
+2026-05-30 11:36:16,495 - INFO - 提取 POI: Unknown Place - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:36:20,234 - INFO - 提取 POI: Unknown Place - 3300 Antone Way, Dublin
+2026-05-30 11:36:22,397 - INFO - 提取 POI: Unknown Place - 1701 El Padro Drive, Livermore
+2026-05-30 11:36:24,541 - INFO - 提取 POI: Unknown Place - 1020 Mocho Street, Livermore
+2026-05-30 11:36:25,112 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 11:36:28,208 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 11:36:29,795 - INFO - 提取 POI: Unknown Place - North Livermore Avenue, Livermore
+2026-05-30 11:36:31,964 - INFO - 提取 POI: Unknown Place - 400 Wall Street, Livermore
+2026-05-30 11:36:34,115 - INFO - 提取 POI: Unknown Place - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:36:38,534 - INFO - 提取 POI: Unknown Place - 3150 Palermo Way, Dublin
+2026-05-30 11:36:40,707 - INFO - 提取 POI: Unknown Place - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:36:42,854 - INFO - 提取 POI: Unknown Place - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:36:45,017 - INFO - 提取 POI: Unknown Place - 3300 Antone Way, Dublin
+2026-05-30 11:36:48,732 - INFO - 提取 POI: Unknown Place - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:36:49,307 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 11:36:52,403 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 11:36:54,000 - INFO - 提取 POI: Unknown Place - Row Townhomes at Cava
+2026-05-30 11:36:57,777 - INFO - 提取 POI: Unknown Place - 2002 Portola Avenue, Livermore
+2026-05-30 11:36:59,932 - INFO - 提取 POI: Unknown Place - North Livermore Avenue, Livermore
+2026-05-30 11:37:02,090 - INFO - 提取 POI: Unknown Place - 3150 Palermo Way, Dublin
+2026-05-30 11:37:04,251 - INFO - 提取 POI: Unknown Place - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:37:06,397 - INFO - 提取 POI: Unknown Place - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:37:08,534 - INFO - 提取 POI: Unknown Place - 3300 Antone Way, Dublin
+2026-05-30 11:37:12,289 - INFO - 提取 POI: Unknown Place - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:37:12,854 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 11:37:15,938 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 11:37:23,430 - INFO - 提取 POI: Unknown Place - 106 North K Street, Livermore
+2026-05-30 11:37:36,419 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 11:37:39,506 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 11:37:41,106 - INFO - 提取 POI: Unknown Place - Row Townhomes at Cava
+2026-05-30 11:37:44,837 - INFO - 提取 POI: Unknown Place - 2002 Portola Avenue, Livermore
+2026-05-30 11:37:46,997 - INFO - 提取 POI: Unknown Place - 106 North K Street, Livermore
+2026-05-30 11:37:49,148 - INFO - 提取 POI: Unknown Place - 3150 Palermo Way, Dublin
+2026-05-30 11:37:51,320 - INFO - 提取 POI: Unknown Place - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:37:53,467 - INFO - 提取 POI: Unknown Place - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:37:55,639 - INFO - 提取 POI: Unknown Place - 3300 Antone Way, Dublin
+2026-05-30 11:37:59,348 - INFO - 提取 POI: Unknown Place - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:37:59,922 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 11:38:03,002 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 11:38:23,566 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 11:38:23,567 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 11:38:46,061 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 11:40:06,999 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:40:07,000 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_100b34637ed6ee7e.png (尝试 1/5)
+2026-05-30 11:40:07,000 - INFO - 当前endpoint: Unknown
+2026-05-30 11:40:08,151 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_100b34637ed6ee7e.png
+2026-05-30 11:41:58,305 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:42:00,306 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:42:00,306 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 11:42:00,307 - INFO - 当前endpoint: Unknown
+2026-05-30 11:42:00,395 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:42:00,536 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:42:01,839 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:42:11,876 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:42:11,876 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:42:20,838 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_ffdc6a71d50ff49f.png
+2026-05-30 11:42:46,493 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 11:42:47,519 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:42:58,146 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 11:43:01,366 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 11:43:03,459 - INFO - 提取 POI: Unknown Place - Back-to-Back Townhomes at Cava
+2026-05-30 11:43:07,192 - INFO - 提取 POI: Unknown Place - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:43:09,382 - INFO - 提取 POI: Unknown Place - North Livermore Avenue, Livermore
+2026-05-30 11:43:11,548 - INFO - 提取 POI: Unknown Place - 3150 Palermo Way, Dublin
+2026-05-30 11:43:13,710 - INFO - 提取 POI: Unknown Place - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:43:17,414 - INFO - 提取 POI: Unknown Place - 3300 Antone Way, Dublin
+2026-05-30 11:43:19,571 - INFO - 提取 POI: Unknown Place - 2780 Constitution Drive, Livermore
+2026-05-30 11:43:21,710 - INFO - 提取 POI: Unknown Place - 401 East Jack London Boulevard, Livermore
+2026-05-30 11:43:22,276 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 11:43:25,355 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 11:43:43,533 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 11:43:46,623 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 11:44:04,858 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 11:44:07,935 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 11:44:26,271 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 11:44:29,352 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 11:44:47,760 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 11:44:50,852 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 11:46:15,795 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:46:15,796 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:46:15,797 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 11:46:15,797 - INFO - 当前endpoint: Unknown
+2026-05-30 11:46:16,342 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:46:16,469 - INFO - 成功解析出 3 个子社区
+2026-05-30 11:46:16,470 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:46:16,470 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 11:46:16,470 - INFO - 当前endpoint: Unknown
+2026-05-30 11:46:16,580 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:46:16,750 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:46:16,751 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 11:46:16,751 - INFO - 当前endpoint: Unknown
+2026-05-30 11:46:16,846 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:46:16,944 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 11:46:16,944 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:46:16,945 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 11:46:16,945 - INFO - 当前endpoint: Unknown
+2026-05-30 11:46:17,108 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:46:17,207 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 11:46:17,207 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:46:17,207 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 11:46:17,207 - INFO - 当前endpoint: Unknown
+2026-05-30 11:46:17,302 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:46:17,404 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 11:46:17,405 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:46:17,406 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 11:46:17,406 - INFO - 当前endpoint: Unknown
+2026-05-30 11:46:17,500 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:46:17,594 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 11:46:17,595 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:46:18,960 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:46:28,638 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:46:28,638 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:46:37,750 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_d003fdc927000b34.png
+2026-05-30 11:46:40,140 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 11:46:41,168 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:46:51,526 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 11:46:54,720 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 11:46:56,477 - INFO - 提取 POI:  - Row Townhomes at Cava
+2026-05-30 11:47:00,502 - INFO - 提取 POI: Valley Montessori School - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:47:02,698 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:47:04,896 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:47:07,102 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:47:10,869 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:47:13,041 - INFO - 提取 POI: William Mendenhall School - 1701 El Padro Drive, Livermore
+2026-05-30 11:47:15,217 - INFO - 提取 POI: Holy Cross Lutheran School - 1020 Mocho Street, Livermore
+2026-05-30 11:47:15,787 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 11:47:18,880 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 11:47:20,484 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:47:22,665 - INFO - 提取 POI: Granada High School - 400 Wall Street, Livermore
+2026-05-30 11:47:24,866 - INFO - 提取 POI: Valley Montessori School - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:47:29,311 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:47:31,495 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:47:33,673 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:47:35,861 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:47:39,609 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:47:40,182 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 11:47:43,277 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 11:47:44,913 - INFO - 提取 POI:  - Row Townhomes at Cava
+2026-05-30 11:47:48,677 - INFO - 提取 POI: Portola Village Center - 2002 Portola Avenue, Livermore
+2026-05-30 11:47:50,890 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:47:53,077 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:47:55,266 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:47:57,427 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:47:59,600 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:48:03,330 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:48:03,897 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 11:48:06,981 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 11:48:14,536 - INFO - 提取 POI: Hidalgo Little Market - 106 North K Street, Livermore
+2026-05-30 11:48:27,594 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 11:48:30,677 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 11:48:32,311 - INFO - 提取 POI:  - Row Townhomes at Cava
+2026-05-30 11:48:36,060 - INFO - 提取 POI: Portola Village Center - 2002 Portola Avenue, Livermore
+2026-05-30 11:48:38,242 - INFO - 提取 POI: Hidalgo Little Market - 106 North K Street, Livermore
+2026-05-30 11:48:40,424 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:48:42,615 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:48:44,781 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:48:46,969 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:48:50,712 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:48:51,272 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 11:48:54,362 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 11:49:15,090 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 11:49:15,090 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 11:49:20,407 - ERROR - 图片处理和入库失败 Row Townhomes at Cava: 2013 (HY000): Lost connection to MySQL server at 'reading initial communication packet', system error: 0
+2026-05-30 11:49:22,408 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:49:22,408 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 11:49:22,408 - INFO - 当前endpoint: Unknown
+2026-05-30 11:49:22,503 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:49:22,633 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:49:23,894 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:49:34,209 - ERROR - Playwright 截图过程中出现错误: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+Call log:
+  - navigating to "https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/", waiting until "load"
+
+2026-05-30 11:49:34,209 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 11:49:35,220 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 11:49:43,820 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 11:49:47,005 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 11:49:48,651 - INFO - 提取 POI:  - Back-to-Back Townhomes at Cava
+2026-05-30 11:49:52,477 - INFO - 提取 POI: Valley Montessori School - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:49:54,638 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:49:56,839 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:49:59,010 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:50:02,731 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:50:04,884 - INFO - 提取 POI: Happy Fish Swim School - 2780 Constitution Drive, Livermore
+2026-05-30 11:50:07,055 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 11:50:07,630 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 11:50:10,719 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 11:50:12,336 - INFO - 提取 POI: In Mind Designs - 2133 Las Positas Court unit k, Livermore
+2026-05-30 11:50:14,501 - INFO - 提取 POI:  - Back-to-Back Townhomes at Cava
+2026-05-30 11:50:16,672 - INFO - 提取 POI: Valley Montessori School - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:50:18,832 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:50:21,002 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:50:23,191 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:50:25,344 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:50:27,511 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:50:29,676 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:50:31,839 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 11:50:32,400 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 11:50:35,485 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 11:50:37,098 - INFO - 提取 POI: In Mind Designs - 2133 Las Positas Court unit k, Livermore
+2026-05-30 11:50:39,285 - INFO - 提取 POI:  - Back-to-Back Townhomes at Cava
+2026-05-30 11:50:41,467 - INFO - 提取 POI: Portola Village Center - 2002 Portola Avenue, Livermore
+2026-05-30 11:50:43,651 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:50:45,826 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:50:47,994 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:50:50,144 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:50:52,308 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:50:54,473 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:50:56,634 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 11:50:57,198 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 11:51:00,292 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 11:51:08,438 - INFO - 提取 POI: Hidalgo Little Market - 106 North K Street, Livermore
+2026-05-30 11:51:22,014 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 11:51:25,101 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 11:51:26,735 - INFO - 提取 POI: In Mind Designs - 2133 Las Positas Court unit k, Livermore
+2026-05-30 11:51:28,905 - INFO - 提取 POI:  - Back-to-Back Townhomes at Cava
+2026-05-30 11:51:31,070 - INFO - 提取 POI: Portola Village Center - 2002 Portola Avenue, Livermore
+2026-05-30 11:51:33,243 - INFO - 提取 POI: Hidalgo Little Market - 106 North K Street, Livermore
+2026-05-30 11:51:35,428 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:51:37,589 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:51:39,742 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:51:41,895 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:51:44,054 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:51:46,226 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 11:51:46,781 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 11:51:49,870 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 11:52:11,652 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 11:52:11,653 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 11:52:33,841 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 11:53:34,604 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 11:53:36,605 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:53:36,605 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-30 11:53:36,605 - INFO - 当前endpoint: Unknown
+2026-05-30 11:53:36,703 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:53:36,839 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的交互式地图截图...
+2026-05-30 11:53:38,106 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:53:56,023 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:53:56,023 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:54:05,527 - INFO - 正在上传截图到 S3: community/Stacked_Flats_at_Cava/sitemap_f170b901606c4641.png
+2026-05-30 11:54:07,617 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 11:54:08,619 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 11:54:17,849 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 11:54:26,679 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:54:26,679 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:54:26,680 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 11:54:26,680 - INFO - 当前endpoint: Unknown
+2026-05-30 11:54:27,218 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 11:54:27,341 - INFO - 成功解析出 3 个子社区
+2026-05-30 11:54:27,342 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:54:27,342 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 11:54:27,342 - INFO - 当前endpoint: Unknown
+2026-05-30 11:54:27,437 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:54:27,609 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:54:27,609 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 11:54:27,610 - INFO - 当前endpoint: Unknown
+2026-05-30 11:54:27,699 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 11:54:27,810 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 11:54:27,810 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:54:27,811 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 11:54:27,811 - INFO - 当前endpoint: Unknown
+2026-05-30 11:54:27,906 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 11:54:28,002 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 11:54:28,003 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:54:28,003 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 11:54:28,003 - INFO - 当前endpoint: Unknown
+2026-05-30 11:54:28,093 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 11:54:28,204 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 11:54:28,204 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:54:28,205 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 11:54:28,205 - INFO - 当前endpoint: Unknown
+2026-05-30 11:54:28,294 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 11:54:28,392 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 11:54:28,393 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 11:54:29,791 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:54:46,553 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:54:46,553 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 11:54:55,553 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_4c66275405b0c49e.png
+2026-05-30 11:54:57,546 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 11:54:58,519 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 11:55:08,356 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 11:55:11,581 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 11:55:27,988 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 11:55:31,080 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 11:55:32,685 - INFO - 提取 POI: William Mendenhall School - 1701 El Padro Drive, Livermore
+2026-05-30 11:55:34,867 - INFO - 提取 POI: Granada High School - 400 Wall Street, Livermore
+2026-05-30 11:55:37,055 - INFO - 提取 POI: Valley Montessori School - 1273 North Livermore Avenue, Livermore
+2026-05-30 11:55:39,336 - INFO - 提取 POI: Vaishali's psychic readings - North Livermore Avenue, Livermore
+2026-05-30 11:55:41,524 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:55:43,717 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:55:45,888 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:55:48,088 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:55:51,844 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:55:52,411 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 11:55:55,494 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 11:56:11,666 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 11:56:14,765 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 11:56:16,376 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:56:20,135 - INFO - 提取 POI: Portola Village Center - 2002 Portola Avenue, Livermore
+2026-05-30 11:56:22,337 - INFO - 提取 POI: Hidalgo Little Market - 106 North K Street, Livermore
+2026-05-30 11:56:24,528 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:56:26,706 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:56:28,880 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:56:31,076 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:56:35,393 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 11:56:38,495 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 11:56:54,703 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 11:56:57,795 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 11:56:59,423 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 11:57:03,219 - INFO - 提取 POI: Portola Village Center - 2002 Portola Avenue, Livermore
+2026-05-30 11:57:05,413 - INFO - 提取 POI: Hidalgo Little Market - 106 North K Street, Livermore
+2026-05-30 11:57:07,589 - INFO - 提取 POI: Kolb Elementary School - 3150 Palermo Way, Dublin
+2026-05-30 11:57:09,783 - INFO - 提取 POI: Mohr Elementary School - 3300 Dennis Drive, Pleasanton
+2026-05-30 11:57:11,970 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 11:57:14,164 - INFO - 提取 POI: John Green Elementary School - 3300 Antone Way, Dublin
+2026-05-30 11:57:18,627 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 11:57:18,627 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 11:57:43,378 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 11:58:31,393 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 11:58:31,393 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_4c66275405b0c49e.png (尝试 1/5)
+2026-05-30 11:58:31,393 - INFO - 当前endpoint: Unknown
+2026-05-30 11:58:32,771 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_4c66275405b0c49e.png
+2026-05-30 12:00:47,148 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 12:00:49,149 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 12:00:49,149 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 12:00:49,149 - INFO - 当前endpoint: Unknown
+2026-05-30 12:00:49,239 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 12:00:49,369 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 12:00:50,683 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 12:01:02,690 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 12:01:02,691 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 12:01:11,697 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_07643b25857ae1ea.png
+2026-05-30 12:01:13,832 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 12:01:14,856 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 12:01:24,413 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 12:01:27,614 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 12:01:43,870 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 12:01:46,961 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 12:01:48,576 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 12:02:03,667 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 12:02:06,751 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 12:02:08,386 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 12:02:23,463 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 12:02:26,545 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 12:02:43,257 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 12:02:46,346 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 12:02:47,966 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 12:03:03,018 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 12:03:06,110 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 12:03:22,885 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 12:03:22,885 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 12:03:48,854 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_07643b25857ae1ea.png (尝试 1/5)
+2026-05-30 12:03:48,855 - INFO - 当前endpoint: Unknown
+2026-05-30 12:03:49,999 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_07643b25857ae1ea.png
+2026-05-30 12:04:14,127 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 12:04:16,128 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 12:04:16,128 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-30 12:04:16,129 - INFO - 当前endpoint: Unknown
+2026-05-30 12:04:16,219 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 12:04:16,443 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的交互式地图截图...
+2026-05-30 12:04:17,743 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 12:04:29,887 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 12:04:29,887 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 12:04:38,948 - INFO - 正在上传截图到 S3: community/Stacked_Flats_at_Cava/sitemap_6be1db0c7f897bf6.png
+2026-05-30 12:04:40,952 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 12:04:41,957 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 12:04:51,459 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 12:04:54,648 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 12:05:10,829 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 12:05:13,921 - INFO - 在 'Restaurants' 下找到 41 个可能图钉。
+2026-05-30 12:05:15,537 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 12:05:30,622 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 12:05:33,702 - INFO - 在 'Shopping' 下找到 61 个可能图钉。
+2026-05-30 12:05:35,366 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 12:05:50,567 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 12:05:53,660 - INFO - 在 'Grocery' 下找到 81 个可能图钉。
+2026-05-30 12:06:10,357 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 12:06:13,439 - INFO - 在 'Medical' 下找到 88 个可能图钉。
+2026-05-30 12:06:15,055 - INFO - 提取 POI: Rancho Las Positas Elementary - 401 East Jack London Boulevard, Livermore
+2026-05-30 12:06:30,132 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 12:06:33,221 - INFO - 在 'Gas' 下找到 108 个可能图钉。
+2026-05-30 12:06:50,035 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-30 12:06:50,035 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-30 12:07:17,074 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_6be1db0c7f897bf6.png (尝试 1/5)
+2026-05-30 12:07:17,075 - INFO - 当前endpoint: Unknown
+2026-05-30 12:07:18,251 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_6be1db0c7f897bf6.png
+2026-05-30 12:07:43,754 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 12:07:45,754 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-30 12:07:45,755 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-30 12:07:45,755 - INFO - 开始执行资源清理...
+2026-05-30 12:07:45,756 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-30 12:07:45,756 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用8次）
+2026-05-30 12:07:45,756 - INFO - 轻量清理域名 topskyhome.s3.us-west-2.amazonaws.com（保留Gateway，已使用3次）
+2026-05-30 12:07:45,756 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-30 12:07:46,708 - INFO - ✓ 图片下载器资源已清理
+2026-05-30 12:07:46,708 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 12:07:46,713 - INFO - ✓ 数据库连接已清理
+2026-05-30 12:07:46,713 - INFO - 资源清理完成
+2026-05-30 12:07:46,716 - INFO - 开始执行资源清理...
+2026-05-30 12:07:46,716 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 12:07:46,720 - INFO - ✓ 数据库连接已清理
+2026-05-30 12:07:46,720 - INFO - 资源清理完成
+2026-05-30 14:16:04,823 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 14:16:04,824 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 14:16:04,824 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 14:16:04,824 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:05,403 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 14:16:05,548 - INFO - 成功解析出 3 个子社区
+2026-05-30 14:16:05,548 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:16:05,548 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 14:16:05,549 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:05,641 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:16:05,814 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 14:16:05,815 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 14:16:05,815 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:05,905 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 14:16:06,012 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 14:16:06,012 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 14:16:06,013 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 14:16:06,013 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:06,133 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 14:16:06,237 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 14:16:06,237 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 14:16:06,237 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 14:16:06,238 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:06,326 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 14:16:06,428 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 14:16:06,428 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 14:16:06,429 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 14:16:06,429 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:06,518 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 14:16:06,617 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 14:16:06,618 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/
+2026-05-30 14:16:06,618 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/ (尝试 1/10)
+2026-05-30 14:16:06,618 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:06,706 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/
+2026-05-30 14:16:06,803 - INFO - 成功丰富户型数据: 提取到描述和 21 张相册图片
+2026-05-30 14:16:06,804 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/
+2026-05-30 14:16:06,804 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/ (尝试 1/10)
+2026-05-30 14:16:06,804 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:07,046 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/
+2026-05-30 14:16:07,143 - INFO - 成功丰富户型数据: 提取到描述和 18 张相册图片
+2026-05-30 14:16:07,143 - INFO - 正在爬取户型详情页: Residence 3 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/
+2026-05-30 14:16:07,143 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/ (尝试 1/10)
+2026-05-30 14:16:07,143 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:08,340 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/
+2026-05-30 14:16:08,511 - INFO - 成功丰富户型数据: 提取到描述和 16 张相册图片
+2026-05-30 14:16:08,511 - INFO - 正在爬取户型详情页: Residence 4 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/
+2026-05-30 14:16:08,511 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/ (尝试 1/10)
+2026-05-30 14:16:08,512 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:08,734 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/
+2026-05-30 14:16:08,830 - INFO - 成功丰富户型数据: 提取到描述和 19 张相册图片
+2026-05-30 14:16:08,830 - INFO - 正在爬取户型详情页: Residence 5 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/
+2026-05-30 14:16:08,830 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/ (尝试 1/10)
+2026-05-30 14:16:08,830 - INFO - 当前endpoint: Unknown
+2026-05-30 14:16:10,453 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/
+2026-05-30 14:16:10,561 - INFO - 成功丰富户型数据: 提取到描述和 12 张相册图片
+2026-05-30 14:16:10,561 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 14:16:12,044 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:16:22,605 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:16:22,605 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:16:31,650 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_f7e3f3b9159e55a0.png
+2026-05-30 14:16:33,985 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:16:34,991 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:16:44,625 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:16:48,029 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:17:05,363 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:17:08,448 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:17:11,633 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 14:17:13,916 - INFO - 提取 POI: BJ's Restaurant & Brewhouse - 3620 Fallon Road, Dublin
+2026-05-30 14:17:16,095 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 14:17:18,285 - INFO - 提取 POI: Subway - 2700 Las Positas Road, Livermore
+2026-05-30 14:17:26,755 - INFO - 提取 POI: Dublin Ranch Golf Course - 5900 Signal Hill Drive, Dublin
+2026-05-30 14:17:28,409 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:17:31,499 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:17:48,760 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:17:51,848 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:18:09,070 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:18:12,165 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:18:26,126 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:18:29,212 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:18:46,567 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 14:18:46,567 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 14:19:12,105 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 14:19:26,673 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 14:19:26,673 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_f7e3f3b9159e55a0.png (尝试 1/5)
+2026-05-30 14:19:26,673 - INFO - 当前endpoint: Unknown
+2026-05-30 14:19:29,292 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_f7e3f3b9159e55a0.png
+2026-05-30 14:21:46,942 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:21:48,943 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:21:48,943 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 14:21:48,944 - INFO - 当前endpoint: Unknown
+2026-05-30 14:21:49,241 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:21:49,373 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/
+2026-05-30 14:21:49,373 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/ (尝试 1/10)
+2026-05-30 14:21:49,373 - INFO - 当前endpoint: Unknown
+2026-05-30 14:21:50,842 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/
+2026-05-30 14:21:50,966 - INFO - 成功丰富户型数据: 提取到描述和 19 张相册图片
+2026-05-30 14:21:50,966 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/
+2026-05-30 14:21:50,967 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/ (尝试 1/10)
+2026-05-30 14:21:50,967 - INFO - 当前endpoint: Unknown
+2026-05-30 14:21:52,178 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/
+2026-05-30 14:21:52,359 - INFO - 成功丰富户型数据: 提取到描述和 18 张相册图片
+2026-05-30 14:21:52,360 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 14:21:53,587 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:22:03,832 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:22:03,832 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:22:13,002 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_408b51a69abda0c8.png
+2026-05-30 14:22:15,107 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:22:16,090 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:22:24,205 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:22:27,517 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:22:44,832 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:22:47,916 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:23:05,098 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:23:08,182 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:23:25,308 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:23:28,382 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:23:45,525 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:23:48,611 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:24:02,524 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:24:05,608 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:24:22,872 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 14:24:22,872 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 14:24:44,489 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 14:24:44,490 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 14:24:44,490 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 14:24:44,490 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:45,054 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 14:24:45,175 - INFO - 成功解析出 3 个子社区
+2026-05-30 14:24:45,176 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:24:45,176 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 14:24:45,176 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:45,269 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:24:45,463 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 14:24:45,463 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 14:24:45,463 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:45,553 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 14:24:45,668 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 14:24:45,669 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 14:24:45,669 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 14:24:45,669 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:45,769 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 14:24:45,866 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 14:24:45,867 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 14:24:45,867 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 14:24:45,867 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:45,955 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 14:24:46,059 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 14:24:46,060 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 14:24:46,060 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 14:24:46,060 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:46,148 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 14:24:46,245 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 14:24:46,245 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/
+2026-05-30 14:24:46,246 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/ (尝试 1/10)
+2026-05-30 14:24:46,246 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:46,332 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/
+2026-05-30 14:24:46,449 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:24:46,449 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/
+2026-05-30 14:24:46,450 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/ (尝试 1/10)
+2026-05-30 14:24:46,450 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:46,538 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/
+2026-05-30 14:24:46,634 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:24:46,634 - INFO - 正在爬取户型详情页: Residence 3 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/
+2026-05-30 14:24:46,634 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/ (尝试 1/10)
+2026-05-30 14:24:46,635 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:46,722 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/
+2026-05-30 14:24:46,872 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:24:46,873 - INFO - 正在爬取户型详情页: Residence 4 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/
+2026-05-30 14:24:46,874 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/ (尝试 1/10)
+2026-05-30 14:24:46,874 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:46,963 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/
+2026-05-30 14:24:47,059 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:24:47,059 - INFO - 正在爬取户型详情页: Residence 5 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/
+2026-05-30 14:24:47,060 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/ (尝试 1/10)
+2026-05-30 14:24:47,060 - INFO - 当前endpoint: Unknown
+2026-05-30 14:24:47,147 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/
+2026-05-30 14:24:47,237 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:24:47,238 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 14:24:48,609 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:24:58,169 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:24:58,170 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:25:12,230 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_4d52a5459c772b40.png
+2026-05-30 14:25:13,688 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:25:14,680 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:25:27,533 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:25:30,707 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:25:48,091 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:25:51,180 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:25:54,366 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 14:25:56,645 - INFO - 提取 POI: BJ's Restaurant & Brewhouse - 3620 Fallon Road, Dublin
+2026-05-30 14:25:58,840 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 14:26:01,015 - INFO - 提取 POI: Subway - 2700 Las Positas Road, Livermore
+2026-05-30 14:26:09,522 - INFO - 提取 POI: Dublin Ranch Golf Course - 5900 Signal Hill Drive, Dublin
+2026-05-30 14:26:11,187 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:26:14,287 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:26:31,516 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:26:34,611 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:26:51,838 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:26:54,926 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:27:09,005 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:27:12,088 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:27:29,427 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 14:27:29,427 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 14:27:51,665 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 14:28:58,500 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 14:28:58,501 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_4d52a5459c772b40.png (尝试 1/5)
+2026-05-30 14:28:58,501 - INFO - 当前endpoint: Unknown
+2026-05-30 14:28:59,488 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_4d52a5459c772b40.png
+2026-05-30 14:30:59,576 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:31:01,577 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:31:01,577 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 14:31:01,577 - INFO - 当前endpoint: Unknown
+2026-05-30 14:31:01,673 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:31:01,802 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/
+2026-05-30 14:31:01,802 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/ (尝试 1/10)
+2026-05-30 14:31:01,802 - INFO - 当前endpoint: Unknown
+2026-05-30 14:31:01,892 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/
+2026-05-30 14:31:01,995 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:31:01,995 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/
+2026-05-30 14:31:01,996 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/ (尝试 1/10)
+2026-05-30 14:31:01,996 - INFO - 当前endpoint: Unknown
+2026-05-30 14:31:02,082 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/
+2026-05-30 14:31:02,276 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:31:02,277 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 14:31:03,519 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:31:14,964 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:31:14,964 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:31:24,013 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_a3ac157fea1cf6f8.png
+2026-05-30 14:31:27,202 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:31:28,212 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:31:36,618 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:31:39,875 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:31:57,321 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:32:00,393 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:32:17,655 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:32:20,725 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:32:37,901 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:32:40,974 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:32:58,150 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:33:01,222 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:33:15,118 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:33:18,189 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:33:35,467 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 14:33:35,467 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 14:33:58,388 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_a3ac157fea1cf6f8.png (尝试 1/5)
+2026-05-30 14:33:58,388 - INFO - 当前endpoint: Unknown
+2026-05-30 14:33:59,571 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_a3ac157fea1cf6f8.png
+2026-05-30 14:34:28,319 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:34:30,320 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:34:30,320 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-30 14:34:30,320 - INFO - 当前endpoint: Unknown
+2026-05-30 14:34:30,411 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:34:30,562 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-1/196356/
+2026-05-30 14:34:30,562 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-1/196356/ (尝试 1/10)
+2026-05-30 14:34:30,562 - INFO - 当前endpoint: Unknown
+2026-05-30 14:34:30,796 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-1/196356/
+2026-05-30 14:34:30,892 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:34:30,892 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-2/196357/
+2026-05-30 14:34:30,892 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-2/196357/ (尝试 1/10)
+2026-05-30 14:34:30,892 - INFO - 当前endpoint: Unknown
+2026-05-30 14:34:31,118 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-2/196357/
+2026-05-30 14:34:31,213 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:34:31,213 - INFO - 正在爬取户型详情页: Residence 3 -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-3/196358/
+2026-05-30 14:34:31,214 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-3/196358/ (尝试 1/10)
+2026-05-30 14:34:31,214 - INFO - 当前endpoint: Unknown
+2026-05-30 14:34:31,438 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-3/196358/
+2026-05-30 14:34:31,532 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:34:31,533 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的交互式地图截图...
+2026-05-30 14:34:32,791 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:34:45,608 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:34:45,608 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:34:54,781 - INFO - 正在上传截图到 S3: community/Stacked_Flats_at_Cava/sitemap_a26f36ec13bb017a.png
+2026-05-30 14:34:56,860 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:34:57,842 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:35:07,251 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:35:10,427 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:35:27,800 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:35:30,884 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:35:48,241 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:35:51,337 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:36:08,584 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:36:11,667 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:36:28,846 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:36:31,931 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:36:45,865 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:36:48,947 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:37:06,237 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-30 14:37:06,237 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-30 14:37:31,687 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_a26f36ec13bb017a.png (尝试 1/5)
+2026-05-30 14:37:31,688 - INFO - 当前endpoint: Unknown
+2026-05-30 14:37:33,006 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_a26f36ec13bb017a.png
+2026-05-30 14:37:59,952 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:38:01,954 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-30 14:38:01,955 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-30 14:38:01,956 - INFO - 开始执行资源清理...
+2026-05-30 14:38:01,956 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-30 14:38:01,956 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用18次）
+2026-05-30 14:38:01,956 - INFO - 轻量清理域名 topskyhome.s3.us-west-2.amazonaws.com（保留Gateway，已使用3次）
+2026-05-30 14:38:01,956 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-30 14:38:03,246 - INFO - ✓ 图片下载器资源已清理
+2026-05-30 14:38:03,246 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 14:38:03,251 - INFO - ✓ 数据库连接已清理
+2026-05-30 14:38:03,251 - INFO - 资源清理完成
+2026-05-30 14:38:03,254 - INFO - 开始执行资源清理...
+2026-05-30 14:38:03,254 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 14:38:03,259 - INFO - ✓ 数据库连接已清理
+2026-05-30 14:38:03,259 - INFO - 资源清理完成
+2026-05-30 14:39:24,849 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 14:39:24,850 - INFO - 开始抓取 Cava 父级页面: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 14:39:24,850 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/ (尝试 1/10)
+2026-05-30 14:39:24,850 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:25,428 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/cava/13309/
+2026-05-30 14:39:25,556 - INFO - 成功解析出 3 个子社区
+2026-05-30 14:39:25,557 - INFO - [1/3] 正在抓取子社区: Row Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:39:25,557 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/ (尝试 1/10)
+2026-05-30 14:39:25,557 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:25,659 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:39:25,832 - INFO - 正在爬取现房详情页: 299 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 14:39:25,832 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/ (尝试 1/10)
+2026-05-30 14:39:25,833 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:25,926 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/299-hermes-commons/1700497/
+2026-05-30 14:39:26,027 - INFO - 成功丰富现房数据: 提取到 21 张相册图片
+2026-05-30 14:39:26,027 - INFO - 正在爬取现房详情页: 122 Brutus Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 14:39:26,027 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/ (尝试 1/10)
+2026-05-30 14:39:26,028 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:26,120 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/122-brutus-commons/1736357/
+2026-05-30 14:39:26,222 - INFO - 成功丰富现房数据: 提取到 18 张相册图片
+2026-05-30 14:39:26,222 - INFO - 正在爬取现房详情页: 307 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 14:39:26,222 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/ (尝试 1/10)
+2026-05-30 14:39:26,222 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:26,317 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/307-hermes-commons/1736358/
+2026-05-30 14:39:26,419 - INFO - 成功丰富现房数据: 提取到 28 张相册图片
+2026-05-30 14:39:26,419 - INFO - 正在爬取现房详情页: 311 Hermes Commons -> https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 14:39:26,420 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/ (尝试 1/10)
+2026-05-30 14:39:26,420 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:26,512 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/city/row-townhomes-at-cava/15635/311-hermes-commons/1712075/
+2026-05-30 14:39:26,606 - INFO - 成功丰富现房数据: 提取到 12 张相册图片
+2026-05-30 14:39:26,606 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/
+2026-05-30 14:39:26,606 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/ (尝试 1/10)
+2026-05-30 14:39:26,607 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:26,700 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-1/196351/
+2026-05-30 14:39:26,813 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:39:26,813 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/
+2026-05-30 14:39:26,814 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/ (尝试 1/10)
+2026-05-30 14:39:26,814 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:26,922 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-2/196352/
+2026-05-30 14:39:27,020 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:39:27,020 - INFO - 正在爬取户型详情页: Residence 3 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/
+2026-05-30 14:39:27,021 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/ (尝试 1/10)
+2026-05-30 14:39:27,021 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:27,112 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-3/196353/
+2026-05-30 14:39:27,262 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:39:27,263 - INFO - 正在爬取户型详情页: Residence 4 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/
+2026-05-30 14:39:27,263 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/ (尝试 1/10)
+2026-05-30 14:39:27,263 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:27,355 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-4/196354/
+2026-05-30 14:39:27,450 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:39:27,451 - INFO - 正在爬取户型详情页: Residence 5 -> https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/
+2026-05-30 14:39:27,451 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/ (尝试 1/10)
+2026-05-30 14:39:27,451 - INFO - 当前endpoint: Unknown
+2026-05-30 14:39:27,546 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/residence-5/196355/
+2026-05-30 14:39:27,636 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:39:27,637 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的交互式地图截图...
+2026-05-30 14:39:28,990 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:39:38,787 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:39:38,788 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:39:47,878 - INFO - 正在上传截图到 S3: community/Row_Townhomes_at_Cava/sitemap_22e1f053a8273f22.png
+2026-05-30 14:39:49,674 - INFO - 正在尝试捕获社区 Row Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:39:50,652 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/row-townhomes-at-cava/15635/
+2026-05-30 14:40:00,246 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:40:03,464 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:40:20,837 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:40:23,927 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:40:27,120 - INFO - 提取 POI: Subway - 3442 Livermore Outlets Drive Fc #6, Livermore
+2026-05-30 14:40:29,384 - INFO - 提取 POI: BJ's Restaurant & Brewhouse - 3620 Fallon Road, Dublin
+2026-05-30 14:40:31,564 - INFO - 提取 POI: Cattlemens - 2882 Kitty Hawk Road, Livermore
+2026-05-30 14:40:33,739 - INFO - 提取 POI: Subway - 2700 Las Positas Road, Livermore
+2026-05-30 14:40:42,226 - INFO - 提取 POI: Dublin Ranch Golf Course - 5900 Signal Hill Drive, Dublin
+2026-05-30 14:40:43,889 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:40:46,974 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:41:04,281 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:41:07,372 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:41:24,654 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:41:27,740 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:41:41,796 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:41:44,874 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:42:02,283 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Row-Townhomes-at-Cava_15635.json
+2026-05-30 14:42:02,283 - INFO - 开始图片处理和数据库同步: Row Townhomes at Cava
+2026-05-30 14:42:25,838 - INFO - ✓ 已创建全局 ImageDownloader 实例
+2026-05-30 14:43:27,767 - INFO - 检测到 FORCE_DIRECT=true，强制使用普通 requests.Session 直连模式。
+2026-05-30 14:43:27,767 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_22e1f053a8273f22.png (尝试 1/5)
+2026-05-30 14:43:27,768 - INFO - 当前endpoint: Unknown
+2026-05-30 14:43:29,451 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Row_Townhomes_at_Cava/sitemap_22e1f053a8273f22.png
+2026-05-30 14:47:28,649 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:47:30,649 - INFO - [2/3] 正在抓取子社区: Back-to-Back Townhomes at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:47:30,649 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/ (尝试 1/10)
+2026-05-30 14:47:30,650 - INFO - 当前endpoint: Unknown
+2026-05-30 14:47:30,792 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:47:30,924 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/
+2026-05-30 14:47:30,924 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/ (尝试 1/10)
+2026-05-30 14:47:30,924 - INFO - 当前endpoint: Unknown
+2026-05-30 14:47:31,018 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-1/196349/
+2026-05-30 14:47:31,130 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:47:31,130 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/
+2026-05-30 14:47:31,130 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/ (尝试 1/10)
+2026-05-30 14:47:31,131 - INFO - 当前endpoint: Unknown
+2026-05-30 14:47:31,222 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/residence-2/196350/
+2026-05-30 14:47:31,398 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:47:31,398 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的交互式地图截图...
+2026-05-30 14:47:32,640 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:47:44,108 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:47:44,108 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:47:53,196 - INFO - 正在上传截图到 S3: community/BacktoBack_Townhomes_at_Cava/sitemap_057b26896b86eca0.png
+2026-05-30 14:47:54,979 - INFO - 正在尝试捕获社区 Back-to-Back Townhomes at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:47:55,970 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/back-to-back-townhomes-at-cava/15615/
+2026-05-30 14:48:07,533 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:48:10,740 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:48:27,971 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:48:31,052 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:48:48,199 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:48:51,290 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:49:08,412 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:49:11,485 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:49:28,631 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:49:31,699 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:49:45,662 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:49:48,738 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:50:06,029 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Back-to-Back-Townhomes-at-Cava_15615.json
+2026-05-30 14:50:06,030 - INFO - 开始图片处理和数据库同步: Back-to-Back Townhomes at Cava
+2026-05-30 14:50:32,686 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_057b26896b86eca0.png (尝试 1/5)
+2026-05-30 14:50:32,686 - INFO - 当前endpoint: Unknown
+2026-05-30 14:50:34,229 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/BacktoBack_Townhomes_at_Cava/sitemap_057b26896b86eca0.png
+2026-05-30 14:50:56,658 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:50:58,659 - INFO - [3/3] 正在抓取子社区: Stacked Flats at Cava -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:50:58,659 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/ (尝试 1/10)
+2026-05-30 14:50:58,659 - INFO - 当前endpoint: Unknown
+2026-05-30 14:50:58,998 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:50:59,132 - INFO - 正在爬取户型详情页: Residence 1 -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-1/196356/
+2026-05-30 14:50:59,132 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-1/196356/ (尝试 1/10)
+2026-05-30 14:50:59,133 - INFO - 当前endpoint: Unknown
+2026-05-30 14:50:59,224 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-1/196356/
+2026-05-30 14:50:59,322 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:50:59,322 - INFO - 正在爬取户型详情页: Residence 2 -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-2/196357/
+2026-05-30 14:50:59,322 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-2/196357/ (尝试 1/10)
+2026-05-30 14:50:59,322 - INFO - 当前endpoint: Unknown
+2026-05-30 14:50:59,415 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-2/196357/
+2026-05-30 14:50:59,512 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:50:59,512 - INFO - 正在爬取户型详情页: Residence 3 -> https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-3/196358/
+2026-05-30 14:50:59,513 - INFO - 发送 GET 请求到 https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-3/196358/ (尝试 1/10)
+2026-05-30 14:50:59,513 - INFO - 当前endpoint: Unknown
+2026-05-30 14:50:59,603 - INFO - 请求成功: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/residence-3/196358/
+2026-05-30 14:50:59,697 - INFO - 成功丰富户型数据: 提取到户型描述
+2026-05-30 14:50:59,697 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的交互式地图截图...
+2026-05-30 14:51:00,956 - INFO - Playwright 正在访问社区页面以查找地图: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:51:12,827 - INFO - 找到交互式地图 iframe: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:51:12,828 - INFO - 正在直接访问地图应用进行截屏: https://next.focus360.com/launch?app=sp&communityId=23143_A_Cava
+2026-05-30 14:51:21,930 - INFO - 正在上传截图到 S3: community/Stacked_Flats_at_Cava/sitemap_79ae1ce82cf380ab.png
+2026-05-30 14:51:23,544 - INFO - 正在尝试捕获社区 Stacked Flats at Cava 的周边设施 POI (这可能需要一些时间)...
+2026-05-30 14:51:24,508 - INFO - POI Capturer: 正在访问页面: https://www.denovahomes.com/new-homes/ca/livermore/stacked-flats-at-cava/15636/
+2026-05-30 14:51:36,864 - INFO - POI Capturer: 开始处理分类 'Schools'
+2026-05-30 14:51:40,046 - INFO - 在 'Schools' 下找到 21 个可能图钉。
+2026-05-30 14:51:57,345 - INFO - POI Capturer: 开始处理分类 'Restaurants'
+2026-05-30 14:52:00,434 - INFO - 在 'Restaurants' 下找到 21 个可能图钉。
+2026-05-30 14:52:17,743 - INFO - POI Capturer: 开始处理分类 'Shopping'
+2026-05-30 14:52:20,850 - INFO - 在 'Shopping' 下找到 21 个可能图钉。
+2026-05-30 14:52:38,059 - INFO - POI Capturer: 开始处理分类 'Grocery'
+2026-05-30 14:52:41,143 - INFO - 在 'Grocery' 下找到 21 个可能图钉。
+2026-05-30 14:52:58,341 - INFO - POI Capturer: 开始处理分类 'Medical'
+2026-05-30 14:53:01,424 - INFO - 在 'Medical' 下找到 8 个可能图钉。
+2026-05-30 14:53:15,373 - INFO - POI Capturer: 开始处理分类 'Gas'
+2026-05-30 14:53:18,461 - INFO - 在 'Gas' 下找到 21 个可能图钉。
+2026-05-30 14:53:35,741 - INFO - 已保存子社区 JSON 数据: data\json\denovahome-Stacked-Flats-at-Cava_15636.json
+2026-05-30 14:53:35,741 - INFO - 开始图片处理和数据库同步: Stacked Flats at Cava
+2026-05-30 14:53:59,812 - INFO - 发送 GET 请求到 https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_79ae1ce82cf380ab.png (尝试 1/5)
+2026-05-30 14:53:59,812 - INFO - 当前endpoint: Unknown
+2026-05-30 14:54:01,874 - INFO - 请求成功: https://topskyhome.s3.us-west-2.amazonaws.com/community/Stacked_Flats_at_Cava/sitemap_79ae1ce82cf380ab.png
+2026-05-30 14:54:29,441 - INFO - 成功完成该子社区的全部处理与同步!
+2026-05-30 14:54:31,442 - INFO - 全部 Cava 子社区抓取任务完成! 总共处理了 3 个社区
+2026-05-30 14:54:31,444 - INFO - 已成功将处理报告保存至: data\processing_summary.json
+2026-05-30 14:54:31,444 - INFO - 开始执行资源清理...
+2026-05-30 14:54:31,444 - INFO - 执行轻量清理（保留Gateway缓存）...
+2026-05-30 14:54:31,444 - INFO - 轻量清理域名 www.denovahomes.com（保留Gateway，已使用18次）
+2026-05-30 14:54:31,444 - INFO - 轻量清理域名 topskyhome.s3.us-west-2.amazonaws.com（保留Gateway，已使用3次）
+2026-05-30 14:54:31,445 - INFO - 轻量清理完成，Gateway缓存已保留
+2026-05-30 14:54:32,414 - INFO - ✓ 图片下载器资源已清理
+2026-05-30 14:54:32,414 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 14:54:32,423 - INFO - ✓ 数据库连接已清理
+2026-05-30 14:54:32,423 - INFO - 资源清理完成
+2026-05-30 14:54:32,426 - INFO - 开始执行资源清理...
+2026-05-30 14:54:32,427 - INFO - ✓ IP轮询客户端已关闭
+2026-05-30 14:54:32,433 - INFO - ✓ 数据库连接已清理
+2026-05-30 14:54:32,433 - INFO - 资源清理完成
